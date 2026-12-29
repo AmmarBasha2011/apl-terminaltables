@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة terminaltables للغة APL
 
 جداول الطرفية. كلمات عربية للغة APL تلف حزمة Python الحقيقية `terminaltables`.
